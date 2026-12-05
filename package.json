@@ -1,0 +1,15 @@
+{
+  "name": "lawha-sadrati",
+  "productName": "اللوحة الرقمية",
+  "version": "36.0.0",
+  "description": "اللوحة الرقمية لمدرسة صدراتي عمر",
+  "main": "main.js",
+  "author": "Sadrati Omar",
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.0.0" },
+  "build": {
+    "appId": "dz.sadrati.lawha",
+    "files": ["main.js", "index.html", "icon.ico"],
+    "win": { "icon": "icon.ico", "target": ["nsis", "portable"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
